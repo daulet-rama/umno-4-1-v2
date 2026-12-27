@@ -4,7 +4,7 @@
 
 Открыть: https://daulet-rama.github.io/umno-4-1-v2/
 
-Комплект чертежей: [umno-4-1-v2.pdf](umno-4-1-v2.pdf).
+Комплект чертежей: [umno-4-1-v2.pdf](umno-4-1-v2.pdf). Смета, расход металла и магазины: [umno-4-1-v2-smeta.pdf](umno-4-1-v2-smeta.pdf).
 
 Первая версия с семнадцатью отдельными улучшениями: https://daulet-rama.github.io/umno-4-1/
 
